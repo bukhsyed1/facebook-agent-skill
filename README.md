@@ -48,3 +48,8 @@ Copy any `fb-*` folder into your agent's skills directory. Each skill is self-co
 
 - Original Instagram Agent Skill pack by [Jake Schincariol](https://github.com/Jakeschincariol/instagram-agent-skill), MIT licence.
 - Facebook adaptation by Syed Bukhari ([bukhsyed1](https://github.com/bukhsyed1)), December 2026. Same MIT terms — see [LICENSE](LICENSE).
+
+## Version history
+
+- **v1.1.0** (1 Dec 2026) — fb-profile Page-name fix: full marks is now a clean brand name, not a "Name | Genre" suffix. The pipe format risks rejection under Meta's no-descriptions-in-the-name rule, so genre words go in the Intro, About, categories and post copy instead. Rubric points unchanged (name still 12, total 100).
+- **v1.0.0** (1 Dec 2026) — initial release.

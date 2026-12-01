@@ -24,22 +24,39 @@ question: is there more of that here, and is it for me.
 
 Facebook facts that shape everything below (all grounded in the brief):
 
-- **The Page name has rules, not a published length.** Meta publishes no
-  character limit for Page names (guides quote 75 characters, but that
-  figure could not be matched to any Meta source). What Meta does publish:
-  the name must accurately reflect the Page and be simple, specific and
+- **The Page name is the clean brand name — nothing appended.** Meta's
+  Page-name rules forbid descriptions or slogans in the name: the name
+  must accurately reflect the Page and be simple, specific and
   grammatically correct; no abusive terms; no "official" unless it is the
   official Page; no all-caps except acronyms; no symbols such as the
-  registered mark, no unnecessary punctuation; no descriptions or slogans
-  in the name (put them in About); no variation of "Facebook", "Meta" or
-  other Meta product names; cannot be only a single general word (e.g.
-  "Pizza") or only a general place name. A Page that changes its name is
-  widely reported to be locked out of further name changes for 60 days —
-  **unverified**: no Meta page stating it was found in the research
-  window. The @username is at least 5 characters, letters A–Z, numbers
-  0–9 and periods only; no generic terms or domain extensions; only a Page
-  admin can create or change it. Meta states no maximum length; two guides
+  registered mark, no unnecessary punctuation; no variation of "Facebook",
+  "Meta" or other Meta product names; cannot be only a single general word
+  (e.g. "Pizza") or only a general place name. Meta's own example of a
+  banned name is *"The Best Cafe – We serve the best coffee in town"* —
+  the description belongs in About, not the name. A `Name | Genre`
+  suffix is the same construction (brand + description after a separator,
+  and `|` is unnecessary punctuation), so do NOT recommend it: it risks
+  rejection at Meta's name-change review, and if approved it is hard to
+  undo. The genre words go in the Intro, About, categories (up to three)
+  and post copy instead — Facebook and Google search read those fields
+  too, and no controlled test was found showing keywords in the name
+  improve discovery, reach or follows. **Correction (1 Dec 2026):** v1.0
+  of this skill recommended the pipe format; deep research the same day
+  proved that advice unsound (see the brief's Dec 1 addendum). A Page
+  that changes its name is widely reported to be locked out of further
+  name changes for 60 days — **unverified as a Meta rule**: no Meta Help
+  page states a period, though the 60-day figure also appears in
+  Facebook's in-product Edit screen, so treat it as a working assumption.
+  Meta publishes no character limit for Page names (guides quote 75
+  characters, but that figure could not be matched to any Meta source).
+  The @username is at least 5 characters, letters A–Z, numbers 0–9 and
+  periods only; no generic terms or domain extensions; only a Page admin
+  can create or change it. Meta states no maximum length; two guides
   agree on 50.
+  **Sourcing caveat:** Meta's Help Center pages returned HTTP 403 on
+  1 Dec 2026 and rendered blank signed-out, so the rule text above is
+  via multiple independent guides quoting Meta verbatim and in agreement
+  — do not present it as read directly from Meta.
 - **The intro / bio is a conflict, not a number.** The profile bio (Intro)
   is widely reported at 101 characters; the Page bio / short description
   is reported at 255 characters in the setup flow, and Meta's Graph API
@@ -178,7 +195,7 @@ land in the 30s and 40s on the first pass and a generous score is useless.
 ```
 PAGE SCORE  38/100
 
-  page name        2/12   name only, no words anyone searches
+  page name        2/12   slogan stuffed into the name
   intro first line 3/12   three nouns and a line that reads like a slogan
   pinned post      0/12   nothing pinned
   highlights       0/8    no Featured collections; Stories expire unseen
@@ -192,23 +209,39 @@ PAGE SCORE  38/100
 Fix in descending order of points lost. Do not rewrite everything at once,
 the user has to actually go and change each of these.
 
-**1. The Page name.** The bold line under the photo, not the @username.
-Format that works: `{Name} | {what you do, in searched words}` — but
-remember Meta's rules: no descriptions or slogans in the name (put them in
-About), no "official" unless it is the official Page, no all-caps except
-acronyms. Give three options. Say plainly that the 75-character figure is
-guide-reported, not Meta-published, and that a name change is widely
-reported to lock further changes for 60 days (unverified) — so the user
-should be sure before changing it. The @username (min 5 characters,
-letters/numbers/periods) should be readable, sayable out loud, and the
-same handle as the other platforms.
+**1. The Page name — keep the clean brand name, do not change it.**
+The bold line under the photo, not the @username. Full marks is the
+official brand name exactly as the user is known everywhere else
+("Nebula Audio"), with nothing appended — no genre, no descriptor, no
+slogan, no pipe. Meta's rules forbid descriptions or slogans in the name
+(Meta's own banned example: "The Best Cafe – We serve the best coffee
+in town", which belongs in About), and a `Name | Genre` suffix is the
+same construction, so never recommend it: it risks rejection at Meta's
+name-change review, and if it is approved the user is stuck with it.
+Do not offer keyword-suffixed name options. The fix for "the name says
+nothing about what this Page does" is the Intro rewrite in item 2, not
+a rename — put the genre words there, in About, in the categories (up
+to three) and in post copy, where Facebook and Google search also read
+them. If the Page's current name is already the clean brand name, say
+so and give it full marks; if it is a slogan or has a descriptor
+stuffed into it, the fix is to strip it back to the brand name only —
+and warn the user first that a name change is a big step: a name change
+is widely reported to lock further changes for 60 days (unverified as
+a Meta rule, but shown in Facebook's in-product Edit screen, so treat
+it as a working assumption), and Meta reviews every request. Say
+plainly that the 75-character figure is guide-reported, not
+Meta-published. The @username (min 5 characters, letters/numbers/
+periods) should be readable, sayable out loud, and the same handle as
+the other platforms.
 
 **2. Intro line one, inside the shortest credible limit.** Who this is for
 and what changes. Not a job title, not adjectives, not a pipe-separated
 list of identities. Plan to **100 characters** (the Graph API Page
 Description figure) and verify in the app — the 255-character setup-flow
 figure conflicts with it, so do not write a 200-character intro and call
-it safe. Give the rewrite counted, and show the count. Then the rest of
+it safe. Give the rewrite counted, and show the count. The genre words
+the name must not carry go here instead: e.g. "Independent dark fantasy
+rock label — Vexa Vertex & Talia Ash." Then the rest of
 the intro plus the About fields (category up to three, contact, website,
 hours) carry one piece of proof or one specific offer, in sentences
 rather than a list.
